@@ -1,0 +1,16 @@
+{
+  "name": "AV Annotator",
+  "short_name": "AV Annotator",
+  "description": "Annotate photos and venue plans with AV symbols and measurements.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#f5f6f7",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
